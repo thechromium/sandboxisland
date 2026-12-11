@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandbox Island 3D - Official Download</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            color: #ffffff;
+            background-color: #2b3a2b;
+            background-image:
+                linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.72)),
+                url("grass.jpg");
+            background-repeat: repeat;
+            background-size: 96px 96px;
+            image-rendering: pixelated;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            width: 100%;
+            padding: 36px 20px;
+            text-align: center;
+            background-image:
+                linear-gradient(rgba(15, 45, 90, 0.65), rgba(10, 25, 50, 0.85)),
+                url("water.jpeg");
+            background-size: 96px 96px;
+            border-bottom: 6px solid #e6d28a;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 0px #111111;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #e6f2ff;
+            text-shadow: 2px 2px 0px #111111;
+        }
+
+        .container {
+            max-width: 820px;
+            width: 92%;
+            margin: 32px auto;
+            padding: 28px;
+            background-image:
+                linear-gradient(rgba(20, 20, 20, 0.84), rgba(20, 20, 20, 0.90)),
+                url("stone.png");
+            background-size: 96px 96px;
+            border: 4px solid #555555;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+        }
+
+        .download-box {
+            text-align: center;
+            padding: 28px 20px;
+            margin-bottom: 28px;
+            background-image:
+                linear-gradient(rgba(40, 25, 10, 0.75), rgba(30, 18, 8, 0.85)),
+                url("wood.jpg");
+            background-size: 96px 96px;
+            border: 3px solid #a8733e;
+        }
+
+        .download-btn {
+            display: inline-block;
+            padding: 16px 34px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+            background-color: #3b9e3b;
+            border: 3px solid #7ce87c;
+            box-shadow: 0 5px 0 #1f5c1f;
+            transition: transform 0.1s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #46b846;
+            transform: translateY(-2px);
+        }
+
+        .download-btn:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #1f5c1f;
+        }
+
+        .version-info {
+            margin-top: 14px;
+            font-size: 0.9rem;
+            color: #dddddd;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-bottom: 14px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #777777;
+            color: #ffe885;
+        }
+
+        .block-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+            gap: 14px;
+            margin-bottom: 28px;
+        }
+
+        .block-card {
+            background: rgba(0, 0, 0, 0.65);
+            border: 2px solid #666666;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .block-card img {
+            width: 64px;
+            height: 64px;
+            object-fit: cover;
+            border: 2px solid #222222;
+            image-rendering: pixelated;
+            margin-bottom: 8px;
+        }
+
+        .block-card span {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .controls-list {
+            list-style: none;
+            margin-bottom: 28px;
+            line-height: 1.8;
+        }
+
+        .controls-list li strong {
+            color: #7ce87c;
+        }
+
+        .install-steps {
+            padding: 18px;
+            background-image:
+                linear-gradient(rgba(15, 35, 15, 0.85), rgba(15, 35, 15, 0.90)),
+                url("leaf.png");
+            background-size: 96px 96px;
+            border: 2px solid #4c8c4c;
+            line-height: 1.7;
+        }
+
+        .install-steps ol {
+            margin-left: 22px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #cccccc;
+            text-shadow: 1px 1px 0 #000000;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SANDBOX ISLAND 3D</h1>
+        <p>Explore, mine, and build on procedurally generated 3D islands.</p>
+    </header>
+
+    <main class="container">
+        <section class="download-box">
+            <a href="SandboxIsland.jar" download="SandboxIsland.jar" class="download-btn">
+                DOWNLOAD SANDBOXISLAND.JAR
+            </a>
+            <p class="version-info">Version 1.0 &bull; Pure Java Edition &bull; Windows / Mac / Linux</p>
+        </section>
+
+        <section>
+            <h2>World Blocks</h2>
+            <div class="block-grid">
+                <div class="block-card">
+                    <img src="grass.jpg" alt="Grass Block">
+                    <span>Grass</span>
+                </div>
+                <div class="block-card">
+                    <img src="sand.png" alt="Sand Block">
+                    <span>Sand</span>
+                </div>
+                <div class="block-card">
+                    <img src="wood.jpg" alt="Wood Block">
+                    <span>Wood</span>
+                </div>
+                <div class="block-card">
+                    <img src="leaf.png" alt="Leaves Block">
+                    <span>Leaves</span>
+                </div>
+                <div class="block-card">
+                    <img src="stone.png" alt="Stone Block">
+                    <span>Stone</span>
+                </div>
+                <div class="block-card">
+                    <img src="water.jpeg" alt="Water Block">
+                    <span>Water</span>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Controls</h2>
+            <ul class="controls-list">
+                <li><strong>W A S D:</strong> Walk around the island</li>
+                <li><strong>SPACE:</strong> Jump</li>
+                <li><strong>Mouse Movement:</strong> Look around (Click inside window to lock cursor)</li>
+                <li><strong>Left-Click:</strong> Break block</li>
+                <li><strong>Right-Click:</strong> Place selected block</li>
+                <li><strong>1 - 5 Keys:</strong> Switch active block (Sand, Grass, Wood, Leaves, Stone)</li>
+                <li><strong>R Key:</strong> Generate a brand-new random island seed</li>
+                <li><strong>ESC Key:</strong> Unlock mouse cursor</li>
+            </ul>
+        </section>
+
+        <section class="install-steps">
+            <h2>How to Play</h2>
+            <ol>
+                <li>Make sure <strong>Java (JRE or JDK 8+)</strong> is installed on your computer.</li>
+                <li>Click the green download button above to get <strong>SandboxIsland.jar</strong>.</li>
+                <li>Double-click <strong>SandboxIsland.jar</strong> to launch the game immediately.</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        Sandbox Island 3D &bull; Built in Java
+    </footer>
+
+</body>
+</html>
+
